@@ -1,181 +1,142 @@
-
+```html
 <!DOCTYPE html>
 <html lang="si">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>SSW Accommodation Sinhala</title>
-
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background: #f1f5f9;
-    color: #1e293b;
-}
-
-.copyright {
-    background: #101827;
-    color: white;
-    text-align: center;
-    padding: 15px;
-}
-
-.copyright a {
-    color: #38bdf8;
-    text-decoration: none;
-}
-
-header {
-    background: linear-gradient(135deg,#142c59,#1769aa);
-    color: white;
-    text-align: center;
-    padding: 40px 15px;
-}
-
-header h1 {
-    font-size: 30px;
-    margin-bottom: 15px;
-}
-
-header p {
-    line-height: 1.8;
-}
-
-.container {
-    max-width: 750px;
-    margin: 40px auto;
-    padding: 20px;
-}
-
-.book {
-    background: white;
-    padding: 30px 20px;
-    border-radius: 15px;
-    text-align: center;
-    box-shadow: 0 4px 15px #0001;
-}
-
-.book-icon {
-    font-size: 75px;
-    margin-bottom: 15px;
-}
-
-.book h2 {
-    color: #1769aa;
-    margin-bottom: 15px;
-}
-
-.book p {
-    line-height: 1.8;
-    margin-bottom: 20px;
-}
-
-.download {
-    display: inline-block;
-    background: #087e50;
-    color: white;
-    padding: 16px 28px;
-    border-radius: 8px;
-    text-decoration: none;
-    font-weight: bold;
-    font-size: 17px;
-}
-
-.download:hover {
-    background: #065f3d;
-}
-
-.info {
-    background: white;
-    margin-top: 25px;
-    padding: 25px;
-    border-radius: 12px;
-    line-height: 2;
-}
-
-.info h3 {
-    color: #1769aa;
-}
-
-footer {
-    background: #101827;
-    color: white;
-    text-align: center;
-    padding: 25px;
-    line-height: 2;
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SSW 1 නවාතැන් සේවා අධ්‍යයන මාර්ගෝපදේශය — 特定技能1号評価試験（宿泊分野）</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Sinhala:wght@400;500;600;700&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #1a365d;
+      --accent: #0f766e;
+      --accent-soft: #e6f4f1;
+      --gold: #8c6d4f;
+      --gold-soft: #f9f5f0;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', 'Noto Sans Sinhala', sans-serif;
+      background-color: #f4f7fa;
+      color: #1f2937;
+    }
+    .font-ja {
+      font-family: 'Noto Serif JP', 'Noto Sans JP', serif;
+    }
+    ruby { ruby-position: over; ruby-align: center; }
+    rt {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.56em;
+      color: #475569;
+      font-weight: 400;
+      line-height: 1.05;
+    }
+    body.hide-furigana rt {
+      visibility: hidden;
+    }
+    .hero-gradient {
+      background: linear-gradient(135deg, #1a365d 0%, #0f4c5c 55%, #0f766e 100%);
+    }
+    .chapter-card {
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .chapter-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px -8px rgba(26, 54, 93, 0.16);
+    }
+    .download-btn {
+      transition: transform 0.15s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+    }
+    .download-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 10px 24px -6px rgba(15, 118, 110, 0.5);
+    }
+    .toast-enter {
+      animation: slideUp 0.25s ease-out;
+    }
+    @keyframes slideUp {
+      from { opacity: 0; transform: translate(-50%, 14px); }
+      to { opacity: 1; transform: translate(-50%, 0); }
+    }
+  </style>
 </head>
+<body class="min-h-screen flex flex-col">
 
-<body>
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a href="#top" class="flex items-center gap-2.5 min-w-0">
+        <span class="w-9 h-9 rounded-lg bg-[#1a365d] text-white font-bold flex items-center justify-center text-sm shrink-0">SSW</span>
+        <div class="min-w-0">
+          <div class="font-bold text-[#1a365d] text-sm sm:text-base truncate leading-tight">නවාතැන් සේවා අධ්‍යයන අත්පොත</div>
+          <div class="text-xs text-[#0f766e] font-medium truncate">宿泊分野 • ජපන්–සිංහල</div>
+        </div>
+      </a>
 
-<div class="copyright">
-© 2026 Developer:
-<a href="https://github.com/gnrZoop" target="_blank">
-github.com/gnrZoop
-</a>
-</div>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="#about" class="hover:text-[#0f766e] transition">විස්තර</a>
+        <a href="https://gnrzoop.github.io/sswagry/index.html" target="_blank" rel="noopener noreferrer" class="hover:text-[#0f766e] transition">SSW Agri</a>
+      </nav>
 
-<header>
-<h1>🇯🇵 SSW Accommodation</h1>
-<p>ජපන් SSW Accommodation විභාගය සඳහා</p>
-<p>සිංහලෙන් නොමිලේ ඉගෙන ගනිමු!</p>
-</header>
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="furiganaToggle" type="button"
+          class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold border border-[#0f766e]/40 text-[#0f766e] bg-[#e6f4f1] hover:bg-[#d2ebe5] transition whitespace-nowrap">
+          ふりがな: ON
+        </button>
+      </div>
+    </div>
+  </header>
 
-<div class="container">
+  <!-- Hero Section -->
+  <main id="top" class="flex-1">
+    <section class="hero-gradient text-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16 grid lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+        <div class="lg:col-span-7 space-y-5">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 text-emerald-200 text-xs font-semibold tracking-wide border border-white/20">
+            <span>නොමිලේ අධ්‍යාපනික අත්පොත</span>
+          </div>
 
-<div class="book">
+          <h1 class="font-ja text-2xl sm:text-4xl font-bold leading-[1.85] pt-2">
+            <ruby>特定技能<rt class="!text-emerald-200">とくていぎのう</rt></ruby>1<ruby>号評価試験<rt class="!text-emerald-200">ごうひょうかしけん</rt></ruby><br>
+            <ruby>宿泊分野<rt class="!text-emerald-200">しゅくはくぶんや</rt></ruby> <ruby>学習用<rt class="!text-emerald-200">がくしゅうよう</rt></ruby>テキスト
+          </h1>
 
-<div class="book-icon">📕</div>
+          <p class="text-base sm:text-xl font-semibold text-emerald-100 leading-relaxed">
+            විශේෂිත කුසලතා අංක 1 (SSW 1) ඇගයීම් විභාගය — නවාතැන් සේවා ක්ෂේත්‍රය සඳහා සම්පූර්ණ සිංහල පරිවර්තනය සහ හිරගනා කියවීම
+          </p>
 
-<h2>SSW Accommodation PDF පාඩම් පොත</h2>
+          <p class="text-sm sm:text-base text-slate-200 leading-relaxed max-w-2xl">
+            ජපානයේ හෝටල් සහ නවාතැන් සේවා ක්ෂේත්‍රයේ (Accommodation Sector) විභාගයට සූදානම් වන ශ්‍රී ලාංකික සිසුන් වෙනුවෙන් පාඩම් 5ම ඇතුළත් කර මුල් රූප සටහන්, කන්ජි උඩින් හිරගනා කියවීම (Furigana) සහ පැහැදිලි සිංහල පරිවර්තනය සමඟ තනි PDF පෙළපොතක් ලෙස සකස් කර ඇත.
+          </p>
 
-<p>
-ජපානයේ SSW Accommodation විභාගයට
-සූදානම් වන ඔබ වෙනුවෙන් සිංහල භාෂාවෙන්
-සකස් කළ අධ්‍යයන ලේඛනය.
-</p>
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a href="https://drive.google.com/drive/folders/1EPkBYNIflTsHowQjoTDdVncxqGo39mjG"
+               target="_blank" rel="noopener noreferrer"
+               class="download-btn inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm sm:text-base shadow-lg">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"/>
+              </svg>
+              <span>සම්පූර්ණ PDF පෙළපොත Download කරන්න</span>
+            </a>
+            <a href="#about"
+               class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/25 text-white font-semibold text-sm sm:text-base transition">
+              <span>විස්තර බලන්න</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </a>
+          </div>
 
-<a href="ssw-accommodation.pdf"
-class="download"
-download>
-⬇️ PDF Download කරන්න
-</a>
+          <div class="flex flex-wrap gap-6 pt-3 text-sm text-emerald-100/95">
+            <div><span class="font-extrabold text-white text-lg">5</span> ප්‍රධාන පාඩම්</div>
+            <div><span class="font-extrabold text-white text-lg">100%</span> Furigana + සිංහල</div>
+            <div><span class="font-extrabold text-white text-lg">PDF</span> නොමිලේ Google Drive</div>
+          </div>
+        </div>
 
-<p style="margin-top:20px;">
-සම්පූර්ණයෙන්ම නොමිලේ!
-</p>
-
-</div>
-
-<div class="info">
-
-<h3>📚 මෙම වෙබ් අඩවියෙන්</h3>
-
-<p>
-✅ නොමිලේ PDF ලබාගන්න.<br>
-✅ ඔබට අවශ්‍ය විට පාඩම් කරන්න.<br>
-✅ SSW විභාගයට සූදානම් වන්න.<br>
-✅ සිංහලෙන් ඉගෙන ගන්න.
-</p>
-
-</div>
-
-</div>
-
-<footer>
-<h3>SSW Accommodation Sinhala Learning</h3>
-<p>ඔබේ ජපන් සිහිනයට ජය වේවා! 🇯🇵</p>
-<p>Developer: gnrZoop</p>
-<p>© 2026 All Rights Reserved.</p>
-</footer>
-
-</body>
-</html>
+        <div class="lg:col-span-5">
+          <div class="bg-white rounded-2xl p-2.5 shadow-2xl border border-white/20 max-w-md mx-auto">
+            <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBAUEBAYFBQUGBgYHCQ4JCQgICRINDQoOFRIWFhUSFBQXGiEcFxgfGRQUHScdHyIjJSUlFhwpLCgkKyEkJST/2wBDAQYGBgkICREJCREkGBQYJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCT/wAARCANfA+gDASIAAhEBAxEB/8QAHAAAAQUBAQEAAAAAAAAAAAAABAACAwUGAQcI/8QAWRAAAQMCAwQFBwcIBwUGBgEFAQACAwQRBRIhBjFBURMiYXGxBxQycoGRoSMkM0JSYsEVJTRjc5Oy0RY1Q1OCotIIRFSS4SZVg6PC8DZFZHSz8Rc3J2V1lP/EABoBAAMBAQEBAAAAAAAAAAAAAAABAgMEBQb/xAAsEQEBAAICAgICAgEFAAIDAAAAAQIRAzESIQRBEzIiURQFI0JhcTOBkbHw/9oADAMBAAIRAxEAPwD6pSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQHjWzH+0rgtcGRbQYfPhsp0M0PysV+70h7ivU8E2lwbaSDp8IxOkro7XPQyAlveN49q+JfybUcACO0qWlhxCgnbUUkstNOzUSQyFjh7Rqs5mH3OkvlzZzy4bcYCGx1ckOMU7fqVY69ux419916ds7/ALRGzWJlsWMU1Vg0x0LnjpYv+Zuo9oCqZQPVUkHheM4bjdOKnDK+mrYT9eCQPHwRioEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkoqmrp6OMyVE0cLB9Z7gAs9iHlAwqlu2mElW8fYGVvvKBtplBV11LQR9JVVEULeb3WuvOsQ29xWsu2FzKRh4Ri7vefwss/NUSVEhkmkfI873PJJ+KnyT5PQcR8oVDBdtFC+pf9p3Vb/MpLzvMEktluvHuiu1MdEjhGMoTHxjksdgAWaqGSPNoj3R6qF8eqNnEWEVdXh1SJ6OpnpZW7nwvLHe8L0XAvLftbg2WOqmhxSFumWpbZ9vXbY++687hZaYjtRUkeqry0dr33Av9oDZ6vysxalqsLkOhdbpY/e3X4L0DCNo8Hx+PpMLxOkrG2vaKQEjvG8e1fHro7FcjdJBKJYZHxSN1D2OLXD2hOclLb7USXythPlf2zwBrRHiprYm/wBlWt6UW5ZvS+K9EwH/AGi6eZrW43gskJ4y0j84/wCV1j8SrmcqnsqSzOCeUvZPH8raTGadkrv7Kc9E/us61/YtK1zXtDmkOB3EHQq9h1JJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJJAJJJIkAXOgQCSVZXbTYRh1xPXRZh9RhzO9wWdrvKXAy7aGifIeD5TlHuCNjbaoerxCjoGZ6qpihH33ALzCv22xquuPOvN2H6sIy/Hf8VRyTPleXyPc9x3ucbkpbK16TiHlDwymu2ljlq3cwMrfedfgs1iG3+L1l2wGOkYf7sXd7z+CzOZczdqNp3sRPVz1UhkqJpJXn6z3En4qIu1UZf2rhcppJcyWZRZks6QS50lCX6JIDz4RdUacEySLsRzYuo3uXHU5PBYIuSsMWu5Qvi1GisnwlpUD47FBzJXdFknB5ox0XYuPj+Uajei6oTtO30r3RdiidH2KwdDYqN0SQmSrni+TdpuUsMXUAtvCnni+TfpwUkMZyN7lS/IMYrjcrPCdpsewAg4Zi1ZStH1GSHJ/ynT4IfoymGO6C8noWE+XzaWgytxGmo8RYN5y9E8+0afBbXCP9oDZmsytxGnrcNed5czpWD2t1+C8GdDoh5YbKvOw9vrfCNsNnseA/JmM0VS4/UbKA/8A5Tr8FcL4pjjIqQRoQdCN4WmwrbfajAi0UGN1kbG7o3v6Rn/K64VTl/tT6wSXz/hf+0BtFSWbiNBQ17Rvc28Tz7rj4LYYV/tBbNVdm4hS12Hu4ksErB7W6/BVM8aNPUElQ4Tt7svjlhQY7QyuP1DIGP8A+V1ir4EEAggg8Qr2CSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSSSQCSQFZj+FUF/OK+nYR9XOCfcNVSVnlGwmC4p46ipPY3KPef5IDVJLzms8pWIS3FLTQU45uu8/gFRVu0uL19xPXzFp+q05R7glaW3rFZi+H4eCaqsgitwc8X929UNb5RMJp7inZPVO+63K33n+S8yLiSSTcniuZlPlS211d5R8SmuKWGCmbzIzu+OnwVBW43iWIk+dVs8o+yXWb7hoq8uXMyW6Nn5k0usmZlwuCYPL7rhcoy5cL0yqTMuF1lCXrhkumSYvuuF45qEuXMyWgmzpudR503MjQTZ0lA59kkh12pIIM7GlFNo7gIjCqcSR7tytBRgNAssJNuTPPVZmppLHcgJIbFaerpd+iqZqXrHRKw8eRVOhzEGyMZDdg37lLNTZAyw3o6jpc8bSRv0SaXL1tVupiQUO+CxstI6h0PVKBnpA03snpGPIoaiG0btOCkih+SabcEXUQ9U6bk6KH5FuiTeZegboUwwHkVaspc3BPNELaBNHnpSuisENJErqalAB0QMsPYheOW1YyH5YIl0SdFFebcinxW4IrTyVroVC6FWT4r8FC6C6DlV8cN76cVaYftDjmCm+HYtXUo+zHM4N925QRRWcQuuiF09tGxwzy47ZYflE89LXsHCohAPvbZa7C/wDaJjcGjFMBkZzfTTB3+VwHivHDAb7l3odLWVedhaj6Mw3y27F4gQx+IS0Tzbq1MLm/EXHxWqw7aPBsXAOH4rRVV9wima4+4FfIPQfLEc0pIMsgcNCOIT/LT8X2ekvkWl2u2lwYXoMdxGACxyiZzm+43C01B5c9s8PbF0tRR1zePnEABPtZZV+WDwr6USXiGFf7R8rzlxLZ5p11dTVFvg4fitTQeXnZKqA858/oSd/Sw5gPa0lVM8f7Lxr0ZJZ3D/KLsjiYHm20GHkncJJejPudYq+gqYKlgfBNHK06hzHBwPuVb2nSRJJJMEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkkgEkkmvkZGMz3taObjZAOSVdUbR4RS/S4jTA8mvzH4KrqPKBg0N+jdPOR9iOwPvslsNKksNU+Uvf5th/tkk/ABVNV5QcZnuI3w04+5HfxujyhbenoepxGiowTU1cENvtvAXkFTtBilXfp8QqXg8M5A9wQBfc3Jue1LyN6vVbdYFTXtVOnI4RMJ+O5U1X5Tom3FJh73cnSvA+AuvPy9cL0bDUVflCxqouI3w04P92y595uqWrxnEK4nzmuqJRyc82925V+bVcLtVNSfmXC5Rl2i5nTNJmSzqIuXMyAkzpF6izLmdJKXOuF+qiL03PZBpcyaXKLpFx0uiYqUuTS9RGW/FMMiaUxeuF9hwUBkTekTCcyXXM6gMhXM5QBGfuTekUGY81wu0QE5kHYkh7pIA3Ci5lw0X3FW0k5Y3Vqr8Gbme/TgPFWNXEQ3cufG+nByy+VVtTWxnQtIQgkgc85nWunVTLusSV2mpQ944KvVZ22R2vjjLInRkEWPBGYPAHwuuNztF3EacRwQ27VJhERc19r6ELP/AJaaS38ehjqa44KuqaQa9VWkge3igpHS5rWBHctPplu7UFZSWieexdo6TPTg23FG1bnlsjC3RSYeRFDq24uo1703nJ/FyGi+6pTRi25WMZiIGp9ylLInDRwCcjK53bOVVJZp0VTJSHMeqtfVU7S3QgquNGDwuixeHJpmGU+WaxCmdTk8FZVFKG1VrKUUpIGih0TP1tRvpjyUD4LHctE+iNtyDnoyOCF48iljh+UIsn9BfgjGwETWtvU8dKc2oS20uegBpOqDZR+bbzZX/mnye5DupdDolspye2dMHzgGylNLnduRj4PnA0R0NEbOdbuS8m9y1Ns9WU1mO0UHm5dHHpuur3EKUhhNuF1BBTZ4xpuRteOXpS0tPd50RL6Q9E7RHU9JaVwtxVjLQEQu01slsXLTKvp7wC4v1lJGaijlzU080DucTy0/BWL6QiIacU59IS69k/LTSe1the3W1lDGOhx+vIH1ZJOkHuddXtL5a9r6R4EslFVt5SwWPvaQsvS0hMe5RSUrg+1k/wAln2j1XpFF/tB1jcwrcAhky8YZy3xBV7h/l7wCp/ScOxKmPY1rx8CvGWUhzvACZTwFsxbZXOXIeOL6FpfK9sZUuyOxcQO5TxPZ8bW+Ku6Pa7Z6vy+bY3h0pduaKhuY+y918tVVP84OiXm9pIzYblU5qPxx9cxyxzC8cjHjm03Tl8nQmopXXgmlisb9R5b4IuXa/aqi6VtFj+JRuDRa87nAew3C0nKjwfUyS+aKXyu7bUga38rCYDf00DHX9trq2pfL3tRCfl6TDKgfs3MPwcqnJB4V9ApLxSl/2h6poHnez8LzxMVQW/AtKtab/aDwd5AqMHr4uZY5j/xCflC8a9WSXntP5dNkZjaR1fB+0p7/AMJKsqfyubF1AuMajj7JYnt8QnuFqtgkqGn292VqQDHtBhtj9qdrfGysocawuoAMOJUcgP2Jmn8U9loYkuMkZILsc1w5g3XUAkkkkAkkkkAkkkkAkkkkAkkkkAkkkkAkkkkAkkkkAkkkkAkkkkAkkkkAkkkkAkkkkAkkkkAkkkkAkkiQBckAdqidV07PSnib3vAQEqSCfjWGx+lXU/seCh5NqcHjFzWNd6rSfwRsLVJUMm2uEs9F07/Vj/nZCy7fUbT1KWd/eQEtwbahJYyXyhPseioGj1pL/gg5dvsRf6EVNH/hJ/FLygb9JeZzbZ4xJcedBgP2GNCDm2hxOb08QqT3PI8EeRberue1gu5waOZKFmxfDqe/S11MwjeDIL+5eRTVUkv0kj33+04lQ5wl5Db1SbbHBIf99Dz9xpd+CAn8oeGR/RQVMv8AhDfxXnBk0XDJZLyG24qPKTJ/YYewftJL+AVbUeUDGJPozTw+rHfxussZCQmukR5BcVG1OM1A6+I1A7GOyj4KtlqpZjeWV8h5ucT4ocvTS66NhKZOFk3OorrhegJekXC9Q5lwvskSUvTcyjLrppdZMVKSmlyjzGyRN0Qtn51zMoybLlyg9pM4XC6yjK4b20QDy9c6RRkniuJ6K08yJrpNFyyaRYJE6ZCU0uJXErJnpy5XLpJIIrppdZcLjdc3pgrrl0k0pnp0lcuuLhdZGho/PZNLtEwrlwnoj8ySYXJJBebPi9Q8b+orisjIaFWbLQPmrjGwXJjJV7iMDorNcLFcc6cvJN+2XqQDJuuiaGK7x1bJtQwGawbqRdHYfT9cG25VtjrZuLx5YIR2p+Atu6YdgUuOR9SEcyubPMzVE/awKJf5NZj/AB0MnisDcIIxAP0da/NWtSzQ9YqvLD0g1utfJjcfYCtpbQyutbRMw6Br4Xg3NlY1cd6OosPqFQYK0ZJfYp37VMf41OKezEx0Olr2VhkyjQIaUa+jZOZJ8QL4HZTqUI6GUOGQuurR+4pjY7jtT2WWPpS1Eb/OtRrlCex0rTbIC1T1bPnjPV/FF09PniBtz8VMvtpd+MAumbb6F9+xCyyRH0muB7VcOpexCy0Qd6TVXqs/cUhjY6quzdoj2QMJuC33pk8AhqA0btES2iLXAgab7qJHRnldRK2mzMULqS2bTgiCyRrAGkrtK2SXNm1FiUrPSZbvbPVNP0cw0VwKXJTtd9oBBTsc+UFw1sQFavmtQBxb6ICzv9Oq5XwVtXRCSGQ/ZaShcMpM8b9OXBXrHRy0cxtYmMgdpQmDxta15O7q+Kiq476qpZS2qSLfXsryfDjkfpuaeCFbT3rXD9d+K1U9MAJgODSD7kSnyb9MA+k6lrcVL5geiDre1WDqe4F91lYOogMOjdbS10rW1y0p6Kku4ttvaVDVUhY86K9wulD6pjOd0/FMPyO0Cr62z8rM2dhpCZHoY0pimJI3laSnow0ucRoQEPiVEI3wu4OJTlOZ/wAtKGopc0t7Jvm3XZ3K9NHmja62/RDmk6w0RvVazLfoJ5keqbICqp7TSacFrGUl4mEDeFT1lNlqiCOa2nSMM95WM70HYmGn7FZmHsTTT3TlaK00yaaZWZp00045J7Lar83PaudCVa+b9i4absVbPaq6IhcMfG3wVmabTcmmmHJGxsC2aeO2SeVluTyEbFtFjUAAixjEowODal4/FcdTX4KN1L2I2W1nHt9tVCLR7Q4kO+YnxRkHlU2zpwA3HZ3W+2xjvELOmn03JpgPJPdGo2EPlm20i9LEoZfXpmfgAi2eXLa9pGY4e8DnTnX3OWC6IhIMI4I8qNR6RH5e9pGDr0GGSf4Hj/1IiP8A2gMbF+kwjDneq54/Ery4griflS1HrbP9oOs+tgFOe6pI/wDSpo/9oR9z0mzrQOGWqv8A+hePhJPyo8Y9oZ/tB01hn2fnvxy1A/kpB/tBUF9cBrB/4zV4oCE66XnR4x7Yz/aBwsk58ErmjhaRhT2/7QGC3GbCcRA4nqfzXh5XLI86PGPcz/tAbPj/AOW4n/ys/wBS4P8AaD2dB62G4qBzyM/1LwtzEwx3R50eMfQlP5dtkpyA51ZCTwkit8QVbU/lQ2eq/wBHqRJ2B7fxK+ZDFomdC0fVF+af5E3jv1X1Y3bOie3M2GcjmAP5rh20pAf0ef4L5Zhqq2kIdT1c8NuLJCFZU+2W0NKepiTnjlI0OVfkjPLDP6fSR22pvq0sx9oXDttAP9zl/wCYLwKm8p2Kwi1TSUtQOYuwo+DyqwEgVGGSxjiWPDvFOZxnZyx7WduItbUb/wDnH8kw7cfZoh7ZP+i8og8ouA1DflKmWmdfdJGR8RdWVPtRhFX9BiVK/s6QDxVbxZZZcs7ehnbiThRs9sh/kmO22qfq00A7ySsayqa9uZjg8c2m6T6nLvuB2qtRn+XP7rXu21rDuhpx7D/NQu2yxE7ugH+D/qsmaoi+u5ROrDa6WjnJn9tZJtdih3Tsb3MChftRij99Y4dwA/BZfz023pnnp5pU5nk0km0OIuFjXT+x6Hfi9U8daqnd3yH+aojW23lM887VLSWrl9Y9297j3kqJ047FVms7Vw1d+KnbSSrMz6Jjp9VWmrN96Y6rJ4qfJWlkZ9d6YZ+1VxqieK4ajtRs9DzPqmdOUCZ7nel0xS2Y0zpjp0J0hXC8o2BXTXTTKeaHDiu3KRJc/amGS3FNXC26ZbO6TtXMy4GLuVBFmK5mK7a6VrIG3DdMN1IuWCBtHY81w3KfvXSFW1bRrhUmW67lRsrUVillKfZJLZGELgGieQmqoDbLhHanHcmoPbiad6cSE0uCBDbrh3LriCmk6IGnFw712/NNJ1Qbi5dIusmF2qZadcuA6LhKa5yY06T2prjYpuZcc6/FM5Hcy5dNLuSa6QN9I270bM8uTS7RQuqG30N+5NMj36NGUdqNhMXW3lJRCJx9I3CSE6bPYg/nhv7Jy0WPtAkFhuF1mtinZcaiB3OY4fBabaDR4PNq5J0581FQRiTEmNeA4ZTvC1FLSQObrG0W5LMYY6+KM7nLW0osFWLPGKLauBkXmwaN5Ki2WpmyVszd1o7/ABRO13+695UeyTvzlJ96PX3rP/k0i3qMMdICGubflZV78IqI33GUrQyIeRotuW3jE2TahrKKYUVQXM0DDqFXbPxucZgGkiwK1VULYbU24xu8FUbJtbmkFt7B4qLPY8Z0lkjyj0Sg3gAnh7Fp5o2E+iFA+jicLlgT8Syw0zZBPBIR3I3aq6fh0N9Lj2rrcJjNndJY8krKXiylbFkrG+r+KOoYy6nvpYOI+K5jVIYa5gvvb+KPwejknoczbHruv71HVX4+gUrL7hZQiHmriTD52XuxQ+avHpRlVtFwZjFY8tUCBvAKtWR3jaSBqAUHj7OjqmXaR1QrWBgfTRGx9AKZV5Y/xgSVoAFrBKijAL762aURLELbl2hiHyndZG/SZio8QgEcsY7CiZoh+RQ7jYJYwz5SI9hU7oukwOwNuqPFZ2ujX8YHpor0LgB9U+CEw2PR4I4M8VaUsBFIR2O19iBwppMhHHKLe8KLV4TtHltWG397+K0sl/O5m8Mhv7lnrWrCP1v/AKlqKllqid439EfBE6VyTpmTELW7FbvhBwiM2+p+KCyXNuTfwVxLGG4VG0bujUz2vP6VWGAMrYnW5j4KyxeAOha61ibIGkFqmLvHxV1ikXzZvcFrj+rLKfyVDYWNoxIdEHjkTejoiON/wVlUR2wp/Y63ghccjApaA/dPglCk/kZTUwkw2N9tQSgXU4DyLK8w1ubCW8w9wQD4rOJRe2uP2JpKcPpojbcFRYtThtYNPS0WipJS2NjdLAAKmx3q1bHWJtc2AuStPpHHP5VnTH2JpjsdyzLPKdgj5HRzNqoHNcWkujuND2FWNPtrs7VWy4pG08ntLfFXqz6bLQxdi4YkoMRoakZoaynkHJsg/migy4vYlp3EC4TAToUui7EVk70shRsA+hHJcMI5IzIeS50fYnsAjCOS50HYjei7F3ohbcjadq7zcckx1OOSsui7FzoOxGx5Kw03YmmlA4fBWvm9+C4ac8k1bVLqbsTDS9itzBfgmGA8kbG1SafsTHQEcFbmn7E009+CNjaoMBsudE5Wpp+xMNN2I2e1XkdySynkrE03YmGmKNjavIPJcIPJGmnO6ya6nKNnsHZcI1RJgKY6EpDYci6aW6KZ0JCYY3XsgIXNTCwKVzCmEG10CIHx24BV1VGHSC4Gp5K0fdATtvK2+7MFNPS2pKmaAnoaiaIADRjyPBcr9rscoKinipsRl6x6wfZ1x7U1rC0PIVXUxumxGN7t7Ron5XR+GN+mok8oOLUskEL46acOFzmbbwUlH5TunrHwTYa8lm90cl/gVkqx5OI3P1WBqBoGvbWVDyPSun+Sp/Dhfp6ZD5RsGlijkkfPD0jsgDoyde8I+PanC53OayvhzN3tc6x+K8feLeYsLbhkhJT5XtM1U4g2dKxo7gj8pf48+ns7a6OUXjlY8cC1wN13zggA339q8VoZTFTNe1zmuzOdo4hGx47idK2FsFfO254uvw7U/MfhevCoJNk7pjzXmUe3GL0sd3OhmH32a/BWFL5Q3uLRUUDdd5Y/X3FTcqVwbwzHmmiVx4rNRbcYS+wkdNT+uy/grGjx7DK0Xp6+nktoetY39qNpuNW2YnenNbdQxyteAWEP7jfwU7ARvRtN9HNbZPAJSBTgQE5UWu5V0NuuZgnXtuTibSyruXsSGoTrpjypuVIBOXbILZllyyk0XLpQ9mFq5ZPuErhMbNDbruRduEkF5G5Ei1dXL2TLbhbZcXS4JjngIVKVk0pGQJrniyqQ3SU06JhkCa6UW3pg9ztLJgNt6Y6VqY6dqFaSFw1THOFlC+Yc1GZhzQNCC8WTDIh3Tppl7UD2IMiYZdUOZVzpEHoQX34ppeoM57PeoZKyGH0pBfkNSgaGF6bmVa/FS7SKMntdoovOamY2LrDk1PY0tHytZ6Tg3vKHNaw+gC/wUMNJLMdI3OPaj48JkGsjms7EbGgbppZNwDQmiAvNy5zu8q4jpaSIdYl7vgsz5QJMuHU/Q/JfKEXYbE6I8hof01PT+k4XQ8uNU0IPykbR2m68zkfUX1mkPe4lQOmmGpcSl5NfxvRptpKYaecAjkEl5x5y8cSkjyHg+jdkHWxulvyPgtXtAMz29yxuyjiMZoiftW+C2O0Gjmg77LCdODPpRYT/AFtH3FbKm+jWMwkn8qM73LZ0xuxXjPSMFFtcetTd5UWydvym79kfEJ+2B69MO9QbJuti2m7o3DwWX/No1z96Hk3FESIZ5sCtiptS2+Hz/s3eCptkx8o71fxV3L1qKYfq3eCptlCA+1/qfioy7htBLqQm2c4hrW5inSEXCTJTGSW21FtVYoaeORr7GI6dqfE5wGrCPYuSubnBJffvRFLK1pu4vI5XS+y0zO0NnVsemtlZbM2/Jrh+td+CA2mcH4hG8ckdsx+gzDlKfALKfsc6WjtxTAARqFId64N60DJ7WRt8+h0FjET8SrnCqaOXC6Zz2XuwXtvVZtY357TnnG63vVzgZvg1MRwaR7blRj3TvSOTDYHX9JqhZhzISQ1xs5Wehuo3WzBOz0JGV2oo/NBTu+3mASp4nTYMGMbmcdLe1F7Z/R0buGZyjwLWhi7JD4rDLttP1cpaWWOlcxzHAgE8eSqsHY41jWgXu0rcwjrT+p+CyuzDG/liAEXvmv7lOcPivqq5rc1aNN8v/qWrmbZ9UTwiPgs5TRh2LRt4Gf8A9S2OKQsjpqyQCxy5USeml7jKZbnT7P4K6nZ8wYOHRqpDS55sfqgK/wASg6CnDN9mfgpx6qsvpnqT6eH1wtDibPmgPYFQUzSJYvXB+K1GKQObSlxGgsPaqx/VnlPakkGbCZL/AG/5IbaJuWioSOR8EaWF+GSgC5zBD7RRn8m0dxYtNvgnBJ7OwfXCXeufAIV436InBDfC5bfb/BQO1e5Tk0xjsIsyPuVXjbc+IRM56K2jdljjA5Krxlt8RhN7ahay+meGP8nzDWQ5a6pbyleP8xUeQ7lzFpJG4/XRdIWkVMg1bcekUSaOoY0E+byX+qWvYffay69xroOGkG40PYiYcRxCDSGtqY7bsspCZllYdaa/ZHM1x929Iuy+nT1Te+K/gjcSt6XbTaGltlxKZ4HB4DvFWcHlOxuI/Kx0s/rMt4LKOnpwbGZrTycC3xThld6Lo3dzgUtQN1S+Vh+6rwoH9lJY/FWcHlOwaS3SxVkJ4jIHD33XmZicPqO9y5YcdEvCDT2Cm242cqSA3EWxk8Jmlqs6fFsOqzanxCkk9WQFeF9GClktu+CXgWn0EGhwu0tcPum6aW62XgkFVVUrw6CqqIiPsyEKzh2w2hgIyYnOQODyHeIS8C8XteVLo+xeTU/lKx+EjpHU04H24gPiFbU3lYmH6VhUZ5mKQ6+wpap6ehGNN6IclkYPKlhT2/LUlXE7mLOHirWn272aqLEYh0RI3SMcEvabFwYhyTTD2JkONYRUWMGJ0kl+HSi/uRTS2VpcxzXDmDdGyCmLXcuGAHgiSzUJZOd0bV5A3QAcEwwabkcWDgVwxDnvQPJXup+xRug7FZmEJjoOxA8lW6n13KN1P2BWhgvfRRup0HtVup1G6mVm6DsURh7EHtVvp9NyidTaK0fCo3QoVtUSU5CrKtoinjc/0cwutHJCqbEIbPZ+0b4qcqrG7GRRZw8j0eCCdB+cGaaWVzTxWY4d6E6L84t7Bqiq2qa2C9c7TgFBTQ5nzu5Eq3qofnrrckJBEGwznm4qbBtW9BaNlx9ZMkpQ4VQPA3Vi+E9HFpuKbJCGtqHJKlVDKezI28LFIQZpWHkLo5sWkfcUhEMwPYiDYGSIvjaO1SxxWA0REkBzC4UscGifstgJmdYoekhIimuPrXVhUQ9YpsEXyUg7E9hHDUTw26OaVnLK8hWUO1eNUYAZXPcBweA7xVWGELjmlPZan21FP5Q8WbZssNLKOeUgn3FWFN5SoXG1TRSx2/unB3jqsdFEh3Ns4jhdPabx4vTafbzBJbZ6l8N+EkZHxVvTY7htXboK+mffh0gB+K8YLbu7FK1lmu04IlReGfT3FkjXDqua71TdOLjx0XhENVU0xzQ1EsZ5teQrWi2qxynPVxGV45S2d4qpUXgexdIUhIV5iPKLi1K8CeCnqRbXQsPwR1N5UqdxAqMPmYeJjeHD4p7TeHJvzKLrnSBZZnlAwB0eeSrdTg6fLMIF/YjafaTDKxoMGJUch5NlF/ciVlePKLvpFzpbKtNZcZgQRzG5MNYOaqVNxWvTJecWVSasfab70jWAC5IQJitDU6ppqLneqp1cB9ZRGvA+sE1+K3M/amOn0VM7ERwcFE7EwNNE1TFdOqUw1So3YndRHErfWTVMV86pHO3aq2u2kwyguKmtjaeDGdZxVbPVsnYWSAOad4KqJsEwiYaU/Rk8WkhCpjPtPV7dVNVP5vhVC+UE/SPlY3Tu1VtFiGJmJjpYadxOpaH2IWfocGpaCpM0T3brDNqrTpgN5JHaUK8f6HfldzpAx1PK08S2zgiDVab1QyYxTxG3SsuN7Wm/goHY9m+iiJP3tAnB46aPzi6a+pYwXc8N71mXYhWz6Z2s7GBR+bvkOeV7u9x
